@@ -1,3 +1,3 @@
 [v0.1.0](#)
 
-rails_app | landing | docs
+[rails app](#) | [landing](#) | docs
